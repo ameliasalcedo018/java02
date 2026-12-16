@@ -1,0 +1,4 @@
+Saturno;Gaseoso;116460.00
+Tierra;Rocoso;12742.00
+Jupiter;Gaseoso;139820.00
+Mercurio;Rocoso;4879.40

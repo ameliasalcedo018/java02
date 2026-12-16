@@ -1,0 +1,32 @@
+[
+   {
+	"nombre": "Saturno",
+	"tipo": "Gaseoso",
+	"diametro": "116460.00"
+   },
+   {
+	"nombre": "Tierra",
+	"tipo": "Rocoso",
+	"diametro": "12742.00"
+   },
+   {
+	"nombre": "Mercurio",
+	"tipo": "Rocoso",
+	"diametro": "4879.40"
+   }
+   {
+	"nombre": "Venus",
+	"tipo": "Rocoso",
+	"diametro": "12103.60"
+   }
+   {
+	"nombre": "Marte",
+	"tipo": "Rocoso",
+	"diametro": "6779.00"
+   }   
+   {
+	"nombre": "Jupiter",
+	"tipo": "Gaseoso",
+	"diametro": "139820.00"
+   }
+]

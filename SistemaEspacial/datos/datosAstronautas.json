@@ -1,0 +1,119 @@
+[
+  {
+    "nombre": "Neil",
+    "apellido": "Armstrong",
+    "altura": "180 cm",
+    "nacionalidad": "Estadounidense",
+    "peso": 77.00,
+    "edad": 82,
+    "fechaNacimiento": "1930-08-05"
+  },
+  {
+    "nombre": "Buzz",
+    "apellido": "Aldrin",
+    "altura": "178 cm",
+    "nacionalidad": "Estadounidense",
+    "peso": 75.00,
+    "edad": 96 ,
+    "fechaNacimiento": "1930-01-20"
+  },
+  {
+    "nombre": "Michael",
+    "apellido": "Collins",
+    "altura": "180 cm",
+    "nacionalidad": "Estadounidense",
+    "peso": 75.00,
+    "edad": 90,
+    "fechaNacimiento": "1930-10-31"
+  },
+  {
+    "nombre": "Yuri",
+    "apellido": "Gagarin",
+    "altura": "157 cm",
+    "nacionalidad": "Rusa",
+    "peso": 69.00,
+    "edad": 34,
+    "fechaNacimiento": "1934-03-09"
+  },
+  {
+    "nombre": "Valentina",
+    "apellido": "Tereshkova",
+    "altura": "166 cm",
+    "nacionalidad": "Rusa",
+    "peso": 65.00,
+    "edad": 89,
+    "fechaNacimiento": "1937-03-06"
+  },
+  {
+    "nombre": "John",
+    "apellido": "Glenn",
+    "altura": "179 cm",
+    "nacionalidad": "Estadounidense",
+    "peso": 75.00,
+    "edad": 95,
+    "fechaNacimiento": "1921-07-18"
+  },
+  {
+    "nombre": "Sally",
+    "apellido": "Ride",
+    "altura": "173 cm",
+    "nacionalidad": "Estadounidense",
+    "peso": 60.00,
+    "edad": 61,
+    "fechaNacimiento": "1951-05-26"
+  },
+  {
+    "nombre": "Chris",
+    "apellido": "Hadfield",
+    "altura": "182 cm",
+    "nacionalidad": "Canadiense",
+    "peso": 80.00,
+    "edad": 67,
+    "fechaNacimiento": "1959-08-29"
+  },
+  {
+    "nombre": "Pedro",
+    "apellido": "Duque",
+    "altura": "178 cm",
+    "nacionalidad": "Española",
+    "peso": 75.00,
+    "edad": 63,
+    "fechaNacimiento": "1963-03-14"
+  },
+  {
+    "nombre": "Mae",
+    "apellido": "Jemison",
+    "altura": "165 cm",
+    "nacionalidad": "Estadounidense",
+    "peso": 60.00,
+    "edad": 70,
+    "fechaNacimiento": "1956-10-17"
+  },
+  {
+    "nombre": "Scott",
+    "apellido": "Kelly",
+    "altura": "175 cm",
+    "nacionalidad": "Estadounidense",
+    "peso": 75.00,
+    "edad": 62,
+    "fechaNacimiento": "1964-02-21"
+  },
+  {
+    "nombre": "Samantha",
+    "apellido": "Cristoforetti",
+    "altura": "165 cm",
+    "nacionalidad": "Italiana",
+    "peso": 55.00,
+    "edad": 49,
+    "fechaNacimiento": "1977-04-26"
+  },
+  {
+    "nombre": "Frank",
+    "apellido": "Rubio",
+    "altura": "180 cm",
+    "nacionalidad": "Estadounidense",
+    "peso": 80.00,
+    "edad": 50,
+    "fechaNacimiento": "1975-12-11"
+  }
+]

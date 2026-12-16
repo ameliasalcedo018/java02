@@ -1,0 +1,13 @@
+Neil;Armstrong;180 cm;Estadounidense;77;82;1930-08-05
+Buzz;Aldrin;178 cm;Estadounidense;75;96;1930-01-20
+Michael;Collins;180 cm;Estadounidense;75;90;1930-10-31
+Yuri;Gagarin;157 cm;Rusa;69;34;1934-03-09
+Valentina;Tereshkova;166 cm;Rusa;65;89;1937-03-06
+John;Glenn;179 cm;Estadounidense;75;95;1921-07-18
+Sally;Ride;173 cm;Estadounidense;60;61;1951-05-26
+Chris;Hadfield;182 cm;Canadiense;80;67;1959-08-29
+Pedro;Duque;178 cm;Española;75;63;1963-03-14
+Mae;Jemison;165 cm;Estadounidense;60;70;1956-10-17
+Scott;Kelly;175 cm;Estadounidense;75;62;1964-02-21
+Samantha;Cristoforetti;165 cm;Italiana;55;49;1977-04-26
+Frank;Rubio;180 cm;Estadounidense;80;50;1975-12-11
