@@ -1,0 +1,10 @@
+{
+	"tipoEntrada" : "DB",
+	"tipoSalida"  : "Ventana",
+	"nombreArchivo" : "datos/datosAstronautas.txt",
+	"plantillaHTML" : "formatos/plantillaHTML.txt",
+	"DBUrl" : "jdbc:mysql://localhost:3308/sistemadb",
+	"DBUser" : "admin",
+	"DBPassword" : "admin"
+}
+

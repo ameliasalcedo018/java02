@@ -1,19 +1,21 @@
 package ame.infraestructura;
 
 import ame.dominio.Astronauta;
+import ame.dominio.Configuracion;
 import java.util.List;
 import java.util.ArrayList;
 import java.nio.file.Files;
 import java.nio.file.Path;
 
-public class AstronautaRepositorioTXT{
+public class AstronautaRepositorioTXT implements AstronautaRepositorio{
 	//Atributos
 	private String nombreArchivo;
 	//Constructor
-	public AstronautaRepositorioTXT(String nombreArchivo){
+	public AstronautaRepositorioTXT(Configuracion config){
 		this.nombreArchivo = nombreArchivo;
 	}
 	//Metodos
+	@Override 
 	public List<Astronauta>getAll(){
 		List<Astronauta> lista = new ArrayList<>();
 		try{

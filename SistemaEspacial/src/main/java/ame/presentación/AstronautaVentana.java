@@ -3,6 +3,9 @@ package ame.presentacion;
 import ame.dominio.Astronauta;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
+import java.awt.BorderLayout;
+import javax.swing.BorderFactory;
+import java.awt.GridLayout;
 import java.util.List;
 
 public class AstronautaVentana{
@@ -20,40 +23,37 @@ public class AstronautaVentana{
 	public void show(List<Astronauta>lista){
 		SwingUtilities.invokeLater(() -> dibujar(lista));
 	}
-	
+	//Dibuja la ventana y su composición
 	private void dibujar (List<Astronauta>lista){
 		JFrame ventana = new JFrame(titulo);
 		ventana.setSize(ancho, alto);
 		ventana.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		ventana.setLocationRelativeTo(null);
-		//Configurar las columnas para la tabla
-		String[] columnas = {
-			"Nombre",
-			"Apellido",
-			"Altura",
-			"Nacionalidad",
-			"Peso",
-			"Edad",
-			"Nacimiento"
-		};
-		//Configuración del modelo de datos para la tabla
-		DefaultTableModel modelo = new DefaultTableModel (columnas, 0);
-		for (Astronauta astronauta:lista){
-			Object[] fila = {
-				astronauta.getNombre(),
-				astronauta.getApellido(),
-				astronauta.getAltura(),
-				astronauta.getNacionalidad(),
-				astronauta.getPeso(),
-				astronauta.getEdad(),
-				astronauta.getFechaNacimiento(),
-			};
-			modelo.addRow(fila);
-		}
-		//Agregación de la tabla a la ventana
-		JTable tabla = new JTable(modelo);
-		JScrollPane panel = new JScrollPane(tabla);
-		ventana.add(panel);
+		
+		//Crear la AstronautaTabla
+		AstronautaTabla tabla = new AstronautaTabla(lista);
+		//Crear el fromulario
+		AstronautaFormulario formulario = new AstronautaFormulario();
+		
+		//Confugracion del lienso de la ventana
+		JPanel panelIzquierdo = new JPanel(new BorderLayout());
+		panelIzquierdo.setBorder(BorderFactory.createEmptyBorder(20,20,20,20));
+		panelIzquierdo.add (formulario.getPanel(),BorderLayout.NORTH);
+		
+		//Agregación de los objetos a la tabla
+		ventana.add(panelIzquierdo, BorderLayout.WEST);
+		ventana.add(tabla.getPanel(), BorderLayout.CENTER);
+		
+		//Configurar el evento click de la tabla de astronautas
+		tabla.getTabla().getSelectionModel().addListSelectionListener(
+			e -> {
+				if(!e.getValueIsAdjusting()){
+					Astronauta astronauta = tabla.getAstronautaSeleccionado();
+					if (astronauta != null) formulario.cargarDatos(astronauta);
+				}
+			}
+		);
+		
 		ventana.setVisible(true);
 	}
 }

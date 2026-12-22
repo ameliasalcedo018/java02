@@ -1,6 +1,7 @@
 package ame.infraestructura;
 
 import ame.dominio.Astronauta;
+import ame.dominio.Configuracion;
 import java.util.List;
 import java.util.ArrayList;
 import java.nio.file.Files;
@@ -10,14 +11,15 @@ import com.google.gson.JsonParser;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 
-public class AstronautaRepositorioJSON{
+public class AstronautaRepositorioJSON implements AstronautaRepositorio{
 	//Atributos
 	private String nombreArchivo;
 	//Constructor
-	public AstronautaRepositorioJSON(String nombreArchivo){
+	public AstronautaRepositorioJSON(Configuracion config){
 		this.nombreArchivo = nombreArchivo;
 	}
 	//Metodos
+	@Override
 	public List<Astronauta>getAll(){
 		List<Astronauta> lista = new ArrayList<>();
 		try{
