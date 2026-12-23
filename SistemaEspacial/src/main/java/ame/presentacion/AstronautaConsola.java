@@ -3,7 +3,7 @@ package ame.presentacion;
 import ame.dominio.Astronauta;
 import java.util.List;
 
-public class AstronautaConsola {
+public class AstronautaConsola implements AstronautaSalida {
 	public void show(List<Astronauta> lista){
 		int contador = 0;
 		for(Astronauta astronauta : lista) {

@@ -44,14 +44,34 @@ public class AstronautaTabla{
 		this.tabla = new JTable(modelo);
 		panel = new JScrollPane(tabla);
 	}
-	//Métodos
+	//Métodos getters
 	public JScrollPane getPanel(){return panel;}
 	public JTable getTabla(){return tabla;}
+	//Método obtener astronauta seleccionado por el usuario
 	public Astronauta getAstronautaSeleccionado(){
 		int fila = tabla.getSelectedRow();
 		if (fila == -1) return null;
 		int indice = tabla.convertRowIndexToModel(fila);
 		
 		return lista.get(indice);
+	}
+	//Método para cargar los datos de la tabla
+	public void cargarDatos(List<Astronauta> lista){
+		this.tabla.clearSelection();
+		this.lista = lista;
+		DefaultTableModel modelo = (DefaultTableModel)this.tabla.getModel();
+		modelo.setRowCount(0);
+		for (Astronauta astronauta:lista){
+			Object[] fila = {
+				astronauta.getNombre(),
+				astronauta.getApellido(),
+				astronauta.getAltura(),
+				astronauta.getNacionalidad(),
+				astronauta.getPeso(),
+				astronauta.getEdad(),
+				astronauta.getFechaNacimiento(),
+			};
+			modelo.addRow(fila);
+		}	
 	}
 }

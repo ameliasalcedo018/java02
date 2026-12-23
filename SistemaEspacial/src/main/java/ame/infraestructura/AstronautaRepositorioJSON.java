@@ -53,4 +53,9 @@ public class AstronautaRepositorioJSON implements AstronautaRepositorio{
 			throw new RuntimeException(mensaje, e);
 		}
 	}
+	@Override
+	public boolean grabar (Astronauta astronauta){
+		//TODO: Falta programar la grabacion de un astronauta en el archivo JSON
+		return true;
+	}
 }

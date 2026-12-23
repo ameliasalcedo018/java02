@@ -12,5 +12,6 @@ ame\infraestructura\AstronautaRepositorio.class
 ame\dominio\Astronauta.class
 ame\infraestructura\PlanetaRepositorioTXT.class
 ame\infraestructura\AstronautaRepositorioDB.class
+ame\presentacion\AstronautaSalida.class
 ame\infraestructura\AstronautaRepositorioTXT.class
 ame\presentacion\PlanetaConsola.class

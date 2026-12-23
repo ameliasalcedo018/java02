@@ -1,20 +1,24 @@
 package ame.presentacion;
 
 import ame.dominio.Astronauta;
+import ame.presentacion.AstronautaSalida;
+import ame.infraestructura.AstronautaRepositorio;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
-import java.awt.BorderLayout;
 import javax.swing.BorderFactory;
 import java.awt.GridLayout;
+import java.awt.BorderLayout;
 import java.util.List;
 
-public class AstronautaVentana{
+public class AstronautaVentana implements AstronautaSalida{
 	//Atributos
+	private AstronautaRepositorio repo;
 	private String titulo;
 	private int ancho;
 	private int alto;
 	//Constructor
-	public AstronautaVentana(String titulo, int ancho, int alto){
+	public AstronautaVentana(AstronautaRepositorio repo, String titulo, int ancho, int alto){
+		this.repo = repo;
 		this.titulo = titulo;
 		this.ancho = ancho;
 		this.alto = alto;
@@ -53,6 +57,22 @@ public class AstronautaVentana{
 				}
 			}
 		);
+		
+		//Configurar el evento click del botón guardar
+		formulario.getBotonGrabar().addActionListener(
+			e -> {
+				try {
+				Astronauta astronauta = formulario.leerDatos();
+				if (this.repo.grabar(astronauta)) {
+					tabla.cargarDatos(this.repo.getAll());
+				}
+				JOptionPane.showMessageDialog(ventana, "Datos del Astronauta grabado con exito.");
+			} catch(Exception ex) {
+				JOptionPane.showMessageDialog(ventana, "El nombre del Astronauta ya existe.");
+			}
+			
+		}
+	);
 		
 		ventana.setVisible(true);
 	}

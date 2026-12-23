@@ -13,7 +13,7 @@ public class App{
 			Configuracion config = new Configuracion();
 			AstronautaRepositorio repo = AstronautaRepositorioFactory.get(config);
 			List<Astronauta> lista = repo.getAll();
-		AstronautaVentana ventana = new AstronautaVentana("Lista de Astronautas", 800,600);
+		AstronautaVentana ventana = new AstronautaVentana(repo,"Lista de Astronautas", 800,600);
 		ventana.show(lista);
 	} 
 				

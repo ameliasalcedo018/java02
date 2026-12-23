@@ -48,4 +48,10 @@ public class AstronautaRepositorioTXT implements AstronautaRepositorio{
 			throw new RuntimeException(mensaje, e);
 		}
 		}
+		
+		@Override
+		public boolean grabar (Astronauta astronauta){
+		//TODO: Falta programar la grabacion de un astronauta en el archivo TXT
+		return true;
+	}
 	}
